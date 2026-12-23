@@ -1,0 +1,1920 @@
+{
+ "semester": "2027-1",
+ "subjects": [
+  {
+   "id": "parasitologia",
+   "name": "Parasitologia Médica",
+   "totalWorkloadMinutes": 4080,
+   "requiredAttendanceRate": 0.75,
+   "activityAttendanceEnabled": false,
+   "noCallPolicy": "neutral",
+   "absencePolicy": "hours",
+   "sessions": [
+    {
+     "id": "parasitologia-001",
+     "date": "2027-03-01",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Apresentação do curso e introdução à Entomologia Médica"
+    },
+    {
+     "id": "parasitologia-002",
+     "date": "2027-03-03",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Apresentação do curso e introdução à Entomologia Médica"
+    },
+    {
+     "id": "parasitologia-003",
+     "date": "2027-03-08",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Diptera: Psychodidae, Simuliidae e Ceratopogonidae"
+    },
+    {
+     "id": "parasitologia-004",
+     "date": "2027-03-10",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Diptera: Psychodidae, Simuliidae e Ceratopogonidae"
+    },
+    {
+     "id": "parasitologia-005",
+     "date": "2027-03-15",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática de Diptera"
+    },
+    {
+     "id": "parasitologia-006",
+     "date": "2027-03-17",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Diptera: Culicidae e Muscomorpha"
+    },
+    {
+     "id": "parasitologia-007",
+     "date": "2027-03-22",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Diptera: Culicidae e Muscomorpha"
+    },
+    {
+     "id": "parasitologia-008",
+     "date": "2027-03-24",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Hemiptera"
+    },
+    {
+     "id": "parasitologia-009",
+     "date": "2027-03-29",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Hemiptera"
+    },
+    {
+     "id": "parasitologia-010",
+     "date": "2027-03-31",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática de Hemiptera e Siphonaptera"
+    },
+    {
+     "id": "parasitologia-011",
+     "date": "2027-04-05",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Siphonaptera, Phthiraptera e Acari"
+    },
+    {
+     "id": "parasitologia-012",
+     "date": "2027-04-07",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Siphonaptera, Phthiraptera e Acari"
+    },
+    {
+     "id": "parasitologia-013",
+     "date": "2027-04-12",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática de Phthiraptera e Acari"
+    },
+    {
+     "id": "parasitologia-014",
+     "date": "2027-04-14",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática de Phthiraptera e Acari"
+    },
+    {
+     "id": "parasitologia-015",
+     "date": "2027-04-19",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "Provas teórica (20 pts) e prática (10 pts) de Entomologia / segunda chamada"
+    },
+    {
+     "id": "parasitologia-016",
+     "date": "2027-04-26",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Amebíase; Giardia e Trichomonas"
+    },
+    {
+     "id": "parasitologia-017",
+     "date": "2027-04-28",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Amebíase; Giardia e Trichomonas"
+    },
+    {
+     "id": "parasitologia-018",
+     "date": "2027-05-03",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática: protozoários intestinais"
+    },
+    {
+     "id": "parasitologia-019",
+     "date": "2027-05-05",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática: protozoários intestinais"
+    },
+    {
+     "id": "parasitologia-020",
+     "date": "2027-05-10",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Malária e toxoplasmose"
+    },
+    {
+     "id": "parasitologia-021",
+     "date": "2027-05-12",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática: Plasmodium e Toxoplasma"
+    },
+    {
+     "id": "parasitologia-022",
+     "date": "2027-05-17",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática: Plasmodium e Toxoplasma"
+    },
+    {
+     "id": "parasitologia-023",
+     "date": "2027-05-19",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Leishmanioses e doença de Chagas"
+    },
+    {
+     "id": "parasitologia-024",
+     "date": "2027-05-24",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Leishmanioses e doença de Chagas"
+    },
+    {
+     "id": "parasitologia-025",
+     "date": "2027-05-26",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "Provas teórica (25 pts) e prática (15 pts) de Protozoologia / segunda chamada"
+    },
+    {
+     "id": "parasitologia-026",
+     "date": "2027-05-31",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Teníase, cisticercose e esquistossomose"
+    },
+    {
+     "id": "parasitologia-027",
+     "date": "2027-06-02",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Teníase, cisticercose e esquistossomose"
+    },
+    {
+     "id": "parasitologia-028",
+     "date": "2027-06-07",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática: Cestoda, Schistosoma e Kato-Katz"
+    },
+    {
+     "id": "parasitologia-029",
+     "date": "2027-06-09",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática: Cestoda, Schistosoma e Kato-Katz"
+    },
+    {
+     "id": "parasitologia-030",
+     "date": "2027-06-14",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Ancilostomíase, estrongiloidíase, ascaridíase, enterobiose e tricuríase"
+    },
+    {
+     "id": "parasitologia-031",
+     "date": "2027-06-16",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática: helmintos e métodos diagnósticos"
+    },
+    {
+     "id": "parasitologia-032",
+     "date": "2027-06-21",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Prática: helmintos e métodos diagnósticos"
+    },
+    {
+     "id": "parasitologia-033",
+     "date": "2027-06-23",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "Provas teórica (20 pts) e prática (10 pts) de Helmintologia / segunda chamada"
+    },
+    {
+     "id": "parasitologia-034",
+     "date": "2027-06-28",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "Provas teórica (20 pts) e prática (10 pts) de Helmintologia / segunda chamada"
+    },
+    {
+     "id": "parasitologia-035",
+     "date": "2027-06-30",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "other",
+     "title": "Exame Especial / revisão",
+     "countsTowardAttendance": false
+    }
+   ]
+  },
+  {
+   "id": "farmacologia",
+   "name": "Farmacologia Médica I",
+   "totalWorkloadMinutes": 6120,
+   "requiredAttendanceRate": 0.75,
+   "activityAttendanceEnabled": false,
+   "noCallPolicy": "neutral",
+   "absencePolicy": "hours",
+   "sessions": [
+    {
+     "id": "farmacologia-001",
+     "date": "2027-03-01",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T1 apresentação da disciplina"
+    },
+    {
+     "id": "farmacologia-002",
+     "date": "2027-03-03",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T1 apresentação da disciplina"
+    },
+    {
+     "id": "farmacologia-003",
+     "date": "2027-03-05",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T2 Farmacocinética I"
+    },
+    {
+     "id": "farmacologia-004",
+     "date": "2027-03-08",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T2 Farmacocinética I"
+    },
+    {
+     "id": "farmacologia-005",
+     "date": "2027-03-10",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T3 Farmacocinética II"
+    },
+    {
+     "id": "farmacologia-006",
+     "date": "2027-03-12",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T4 Farmacocinética III"
+    },
+    {
+     "id": "farmacologia-007",
+     "date": "2027-03-15",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T4 Farmacocinética III"
+    },
+    {
+     "id": "farmacologia-008",
+     "date": "2027-03-17",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T5 Farmacocinética IV"
+    },
+    {
+     "id": "farmacologia-009",
+     "date": "2027-03-19",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T5 Farmacocinética IV"
+    },
+    {
+     "id": "farmacologia-010",
+     "date": "2027-03-22",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "1ª prova — Cinética"
+    },
+    {
+     "id": "farmacologia-011",
+     "date": "2027-03-24",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T6 Mecanismo de ação de fármacos"
+    },
+    {
+     "id": "farmacologia-012",
+     "date": "2027-03-29",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T6 Mecanismo de ação de fármacos"
+    },
+    {
+     "id": "farmacologia-013",
+     "date": "2027-03-31",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T7 Receptores farmacológicos"
+    },
+    {
+     "id": "farmacologia-014",
+     "date": "2027-04-02",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T7 Receptores farmacológicos"
+    },
+    {
+     "id": "farmacologia-015",
+     "date": "2027-04-05",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T8 Segundos mensageiros"
+    },
+    {
+     "id": "farmacologia-016",
+     "date": "2027-04-07",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Exercícios de Farmacodinâmica"
+    },
+    {
+     "id": "farmacologia-017",
+     "date": "2027-04-09",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Exercícios de Farmacodinâmica"
+    },
+    {
+     "id": "farmacologia-018",
+     "date": "2027-04-12",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "2ª prova — Dinâmica"
+    },
+    {
+     "id": "farmacologia-019",
+     "date": "2027-04-14",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "2ª prova — Dinâmica"
+    },
+    {
+     "id": "farmacologia-020",
+     "date": "2027-04-16",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T9 Farmacologia do SNA"
+    },
+    {
+     "id": "farmacologia-021",
+     "date": "2027-04-19",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T10 Farmacologia do SNA II"
+    },
+    {
+     "id": "farmacologia-022",
+     "date": "2027-04-23",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T10 Farmacologia do SNA II"
+    },
+    {
+     "id": "farmacologia-023",
+     "date": "2027-04-26",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T11 Farmacologia do SNA III"
+    },
+    {
+     "id": "farmacologia-024",
+     "date": "2027-04-28",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T11 Farmacologia do SNA III"
+    },
+    {
+     "id": "farmacologia-025",
+     "date": "2027-04-30",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "S1 Seminários grupos 1 e 2 / T12 SNA IV"
+    },
+    {
+     "id": "farmacologia-026",
+     "date": "2027-05-03",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "3ª prova — SNA"
+    },
+    {
+     "id": "farmacologia-027",
+     "date": "2027-05-05",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "3ª prova — SNA"
+    },
+    {
+     "id": "farmacologia-028",
+     "date": "2027-05-07",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T13 Diuréticos I; T14 Diuréticos II"
+    },
+    {
+     "id": "farmacologia-029",
+     "date": "2027-05-10",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T15 Anti-hipertensivos I; T16 Anti-hipertensivos II"
+    },
+    {
+     "id": "farmacologia-030",
+     "date": "2027-05-12",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T15 Anti-hipertensivos I; T16 Anti-hipertensivos II"
+    },
+    {
+     "id": "farmacologia-031",
+     "date": "2027-05-14",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "S2 Seminários grupos 3 e 4; S3 grupos 5 e 6"
+    },
+    {
+     "id": "farmacologia-032",
+     "date": "2027-05-17",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "S2 Seminários grupos 3 e 4; S3 grupos 5 e 6"
+    },
+    {
+     "id": "farmacologia-033",
+     "date": "2027-05-19",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T17 Cardiotônicos I; T18 Cardiotônicos II"
+    },
+    {
+     "id": "farmacologia-034",
+     "date": "2027-05-21",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "4ª prova — Cardio I; ED Cardio I (grupos 7 e 8)"
+    },
+    {
+     "id": "farmacologia-035",
+     "date": "2027-05-24",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "4ª prova — Cardio I; ED Cardio I (grupos 7 e 8)"
+    },
+    {
+     "id": "farmacologia-036",
+     "date": "2027-05-26",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T19 Antiarrítmicos; T20 Antiarrítmicos II"
+    },
+    {
+     "id": "farmacologia-037",
+     "date": "2027-05-31",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T19 Antiarrítmicos; T20 Antiarrítmicos II"
+    },
+    {
+     "id": "farmacologia-038",
+     "date": "2027-06-02",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T21 Hemostáticos; T22 Anticoagulantes"
+    },
+    {
+     "id": "farmacologia-039",
+     "date": "2027-06-04",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T23 Antianginosos; S4 ED Cardio II (grupos 9 e 10)"
+    },
+    {
+     "id": "farmacologia-040",
+     "date": "2027-06-07",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T23 Antianginosos; S4 ED Cardio II (grupos 9 e 10)"
+    },
+    {
+     "id": "farmacologia-041",
+     "date": "2027-06-09",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "5ª prova — Cardio II"
+    },
+    {
+     "id": "farmacologia-042",
+     "date": "2027-06-11",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "5ª prova — Cardio II"
+    },
+    {
+     "id": "farmacologia-043",
+     "date": "2027-06-14",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T24 Inflamação; T25 AINEs; vídeo sobre anti-inflamatórios"
+    },
+    {
+     "id": "farmacologia-044",
+     "date": "2027-06-16",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T26 Anti-inflamatórios esteroidais; T27 imunossupressores e exercício"
+    },
+    {
+     "id": "farmacologia-045",
+     "date": "2027-06-18",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T26 Anti-inflamatórios esteroidais; T27 imunossupressores e exercício"
+    },
+    {
+     "id": "farmacologia-046",
+     "date": "2027-06-21",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "S5/S6 seminários (grupos 11–14)"
+    },
+    {
+     "id": "farmacologia-047",
+     "date": "2027-06-23",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "S5/S6 seminários (grupos 11–14)"
+    },
+    {
+     "id": "farmacologia-048",
+     "date": "2027-06-25",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T28 Dor e opioides; T29 anestésicos locais"
+    },
+    {
+     "id": "farmacologia-049",
+     "date": "2027-06-28",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "6ª prova — Analgésicos/Anestésicos"
+    },
+    {
+     "id": "farmacologia-050",
+     "date": "2027-06-30",
+     "startTime": "16:00",
+     "endTime": "18:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "6ª prova — Analgésicos/Anestésicos"
+    },
+    {
+     "id": "farmacologia-051",
+     "date": "2027-07-02",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T30 Anestésicos gerais; segunda chamada/exame especial/revisão"
+    }
+   ]
+  },
+  {
+   "id": "microbiologia",
+   "name": "Microbiologia Médica",
+   "totalWorkloadMinutes": 6360,
+   "requiredAttendanceRate": 0.75,
+   "activityAttendanceEnabled": false,
+   "noCallPolicy": "neutral",
+   "absencePolicy": "hours",
+   "sessions": [
+    {
+     "id": "microbiologia-001",
+     "date": "2027-03-02",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Abertura da disciplina e organização do laboratório"
+    },
+    {
+     "id": "microbiologia-002",
+     "date": "2027-03-04",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Abertura da disciplina e organização do laboratório"
+    },
+    {
+     "id": "microbiologia-003",
+     "date": "2027-03-09",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T1 Citologia e fisiologia bacterianas; P1.1 apresentação prática e P1.2 ubiquidade"
+    },
+    {
+     "id": "microbiologia-004",
+     "date": "2027-03-11",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T1 Citologia e fisiologia bacterianas; P1.1 apresentação prática e P1.2 ubiquidade"
+    },
+    {
+     "id": "microbiologia-005",
+     "date": "2027-03-16",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T2 Controle químico e físico; P2.1 leitura de ubiquidade e P2.2 Gram"
+    },
+    {
+     "id": "microbiologia-006",
+     "date": "2027-03-18",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T3 Antimicrobianos e resistência; P3 lavagem das mãos e antissepsia"
+    },
+    {
+     "id": "microbiologia-007",
+     "date": "2027-03-23",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T3 Antimicrobianos e resistência; P3 lavagem das mãos e antissepsia"
+    },
+    {
+     "id": "microbiologia-008",
+     "date": "2027-03-25",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T4 Relação microrganismo-hospedeiro; P4.1 leitura do controle e P4.2 isolamento de cocos Gram-positivos"
+    },
+    {
+     "id": "microbiologia-009",
+     "date": "2027-03-30",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T5 Diagnóstico microbiológico; P5 cocos Gram-positivos: Gram, catalase, coagulase e DNase"
+    },
+    {
+     "id": "microbiologia-010",
+     "date": "2027-04-01",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T5 Diagnóstico microbiológico; P5 cocos Gram-positivos: Gram, catalase, coagulase e DNase"
+    },
+    {
+     "id": "microbiologia-011",
+     "date": "2027-04-06",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "AT1 — Microbiologia Geral (T1–T5, 16 pts); P6.1 leitura de coagulase/DNase e P6.2 antibiograma"
+    },
+    {
+     "id": "microbiologia-012",
+     "date": "2027-04-08",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T6 Cocos Gram-positivos; P7.1 leitura do antibiograma e P7.2 isolamento de enterobactérias"
+    },
+    {
+     "id": "microbiologia-013",
+     "date": "2027-04-13",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T6 Cocos Gram-positivos; P7.1 leitura do antibiograma e P7.2 isolamento de enterobactérias"
+    },
+    {
+     "id": "microbiologia-014",
+     "date": "2027-04-15",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T7 Bastonetes Gram-negativos; P8 identificação de enterobactérias: triagem"
+    },
+    {
+     "id": "microbiologia-015",
+     "date": "2027-04-20",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T8 Bactérias anaeróbias; P9 bateria bioquímica de enterobactérias"
+    },
+    {
+     "id": "microbiologia-016",
+     "date": "2027-04-22",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T8 Bactérias anaeróbias; P9 bateria bioquímica de enterobactérias"
+    },
+    {
+     "id": "microbiologia-017",
+     "date": "2027-04-27",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T9 BAAR: tuberculose e hanseníase; revisão bacteriologia"
+    },
+    {
+     "id": "microbiologia-018",
+     "date": "2027-04-29",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "AT2 — Bacteriologia (T6–T11, 20 pts); AP1 — Bacteriologia (8 pts)"
+    },
+    {
+     "id": "microbiologia-019",
+     "date": "2027-05-04",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "AT2 — Bacteriologia (T6–T11, 20 pts); AP1 — Bacteriologia (8 pts)"
+    },
+    {
+     "id": "microbiologia-020",
+     "date": "2027-05-06",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T10 Bactérias associadas a ISTs; P10.1 microcultivo de fungos e P10.2 leveduras"
+    },
+    {
+     "id": "microbiologia-021",
+     "date": "2027-05-11",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T11 Meningites bacterianas; P11 leitura do microcultivo"
+    },
+    {
+     "id": "microbiologia-022",
+     "date": "2027-05-13",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T11 Meningites bacterianas; P11 leitura do microcultivo"
+    },
+    {
+     "id": "microbiologia-023",
+     "date": "2027-05-18",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T12 Fungos e diagnóstico micológico; P12 titulação de bacteriófagos"
+    },
+    {
+     "id": "microbiologia-024",
+     "date": "2027-05-20",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "AT3 — Micologia (T12–T15, 13 pts); AP2 — Micologia/Virologia (5 pts)"
+    },
+    {
+     "id": "microbiologia-025",
+     "date": "2027-05-25",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "AT3 — Micologia (T12–T15, 13 pts); AP2 — Micologia/Virologia (5 pts)"
+    },
+    {
+     "id": "microbiologia-026",
+     "date": "2027-06-01",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T13 Antifúngicos e micoses superficiais/cutâneas; P13.1 leitura de fagos e P13.2 células eucariotas"
+    },
+    {
+     "id": "microbiologia-027",
+     "date": "2027-06-03",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T14 Micoses subcutâneas; PBL2: apresentação/discussão (4 pts)"
+    },
+    {
+     "id": "microbiologia-028",
+     "date": "2027-06-08",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T14 Micoses subcutâneas; PBL2: apresentação/discussão (4 pts)"
+    },
+    {
+     "id": "microbiologia-029",
+     "date": "2027-06-10",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T15 Micoses sistêmicas; trabalho final/apresentações (10 pts)"
+    },
+    {
+     "id": "microbiologia-030",
+     "date": "2027-06-15",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T16 Partícula e multiplicação viral; T17 patogênese viral/Poxvirus; PBL1 ou retomada (4 pts, se ainda não realizado)"
+    },
+    {
+     "id": "microbiologia-031",
+     "date": "2027-06-17",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T16 Partícula e multiplicação viral; T17 patogênese viral/Poxvirus; PBL1 ou retomada (4 pts, se ainda não realizado)"
+    },
+    {
+     "id": "microbiologia-032",
+     "date": "2027-06-22",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "T18 COVID-19; T19 arbovírus; T20 sarampo, rubéola, caxumba e influenza"
+    },
+    {
+     "id": "microbiologia-033",
+     "date": "2027-06-24",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "AT4 — Virologia (T16–T22, 20 pts)"
+    },
+    {
+     "id": "microbiologia-034",
+     "date": "2027-06-29",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "AT4 — Virologia (T16–T22, 20 pts)"
+    },
+    {
+     "id": "microbiologia-035",
+     "date": "2027-07-01",
+     "startTime": "10:00",
+     "endTime": "12:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "T21 HIV/AIDS; T22 vírus gastroentéricos, rotavirose e poliomielite; provas suplementares / exame especial"
+    }
+   ]
+  },
+  {
+   "id": "iaps2",
+   "name": "IAPS II",
+   "totalWorkloadMinutes": 4320,
+   "requiredAttendanceRate": 0.75,
+   "activityAttendanceEnabled": false,
+   "noCallPolicy": "neutral",
+   "absencePolicy": "hours",
+   "sessions": [
+    {
+     "id": "iaps2-001",
+     "date": "2027-03-02",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Aula conjunta: aula inaugural"
+    },
+    {
+     "id": "iaps2-002",
+     "date": "2027-03-09",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Projeto de extensão: Além dos Muros — A Loucura como Pontapé para a Extensão"
+    },
+    {
+     "id": "iaps2-003",
+     "date": "2027-03-16",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Projeto: Coletando Histórias — descobrindo a realidade da APS"
+    },
+    {
+     "id": "iaps2-004",
+     "date": "2027-03-23",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Projeto: O Mosaico Invisível — análise e interpretação"
+    },
+    {
+     "id": "iaps2-005",
+     "date": "2027-03-30",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Saúde Digital: cadastro e-SUS APS"
+    },
+    {
+     "id": "iaps2-006",
+     "date": "2027-04-06",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Projeto: Transformando Ideias em Ação — criação de soluções"
+    },
+    {
+     "id": "iaps2-007",
+     "date": "2027-04-13",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Saúde Digital: acolhimento na APS e escuta inicial"
+    },
+    {
+     "id": "iaps2-008",
+     "date": "2027-04-20",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Projeto: O Ciclo da Mudança — monitoramento e avaliação"
+    },
+    {
+     "id": "iaps2-009",
+     "date": "2027-04-27",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Saúde Digital: compartilhamento de dados e atendimento à distância"
+    },
+    {
+     "id": "iaps2-010",
+     "date": "2027-05-04",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Projeto: Conectando Saberes — preparação do seminário"
+    },
+    {
+     "id": "iaps2-011",
+     "date": "2027-05-11",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Saúde Digital: boas práticas de registro"
+    },
+    {
+     "id": "iaps2-012",
+     "date": "2027-05-18",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Saúde Digital: consulta e notas SOAP"
+    },
+    {
+     "id": "iaps2-013",
+     "date": "2027-05-25",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Saúde Digital: terminologias (CID, CIAP-2, SIGTAP) e escrita"
+    },
+    {
+     "id": "iaps2-014",
+     "date": "2027-06-01",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "Avaliação parcial — etapa de práticas de registro (data prevista)"
+    },
+    {
+     "id": "iaps2-015",
+     "date": "2027-06-08",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Projeto de extensão: desenvolvimento e acompanhamento das ações"
+    },
+    {
+     "id": "iaps2-016",
+     "date": "2027-06-15",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Projeto de extensão: análise/interpretação e sistematização"
+    },
+    {
+     "id": "iaps2-017",
+     "date": "2027-06-22",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Preparação dos seminários de encerramento"
+    },
+    {
+     "id": "iaps2-018",
+     "date": "2027-06-29",
+     "startTime": "14:00",
+     "endTime": "18:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "Seminários conjuntos de encerramento e avaliação do projeto"
+    }
+   ]
+  },
+  {
+   "id": "fisiologia",
+   "name": "Fisiologia Médica",
+   "totalWorkloadMinutes": 7680,
+   "requiredAttendanceRate": 0.75,
+   "activityAttendanceEnabled": false,
+   "noCallPolicy": "neutral",
+   "absencePolicy": "hours",
+   "sessions": [
+    {
+     "id": "fisiologia-001",
+     "date": "2027-03-03",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Cardiovascular: introdução, coração como bomba e ciclo cardíaco"
+    },
+    {
+     "id": "fisiologia-002",
+     "date": "2027-03-05",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: introdução, coração como bomba e ciclo cardíaco"
+    },
+    {
+     "id": "fisiologia-003",
+     "date": "2027-03-05",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: introdução, coração como bomba e ciclo cardíaco"
+    },
+    {
+     "id": "fisiologia-004",
+     "date": "2027-03-10",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Cardiovascular: eletrofisiologia cardíaca"
+    },
+    {
+     "id": "fisiologia-005",
+     "date": "2027-03-12",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: eletrofisiologia cardíaca"
+    },
+    {
+     "id": "fisiologia-006",
+     "date": "2027-03-12",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: regulação da atividade cardíaca"
+    },
+    {
+     "id": "fisiologia-007",
+     "date": "2027-03-17",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Cardiovascular: regulação da atividade cardíaca"
+    },
+    {
+     "id": "fisiologia-008",
+     "date": "2027-03-19",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: princípios de eletrocardiografia"
+    },
+    {
+     "id": "fisiologia-009",
+     "date": "2027-03-19",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: princípios de eletrocardiografia"
+    },
+    {
+     "id": "fisiologia-010",
+     "date": "2027-03-24",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Cardiovascular: prática de ECG e eixo elétrico médio"
+    },
+    {
+     "id": "fisiologia-011",
+     "date": "2027-03-31",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Cardiovascular: prática de ECG e eixo elétrico médio"
+    },
+    {
+     "id": "fisiologia-012",
+     "date": "2027-04-02",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: eletrocardiografia e arritmias"
+    },
+    {
+     "id": "fisiologia-013",
+     "date": "2027-04-02",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: eletrocardiografia e arritmias"
+    },
+    {
+     "id": "fisiologia-014",
+     "date": "2027-04-07",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Cardiovascular: hemodinâmica"
+    },
+    {
+     "id": "fisiologia-015",
+     "date": "2027-04-09",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: hemodinâmica"
+    },
+    {
+     "id": "fisiologia-016",
+     "date": "2027-04-09",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Cardiovascular: regulação neural/humoral da pressão arterial; prática de pressão, pulso e ausculta"
+    },
+    {
+     "id": "fisiologia-017",
+     "date": "2027-04-14",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Cardiovascular: regulação neural/humoral da pressão arterial; prática de pressão, pulso e ausculta"
+    },
+    {
+     "id": "fisiologia-018",
+     "date": "2027-04-16",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "GD e prova do módulo Cardiovascular (32 pts; datas previstas)"
+    },
+    {
+     "id": "fisiologia-019",
+     "date": "2027-04-16",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "GD e prova do módulo Cardiovascular (32 pts; datas previstas)"
+    },
+    {
+     "id": "fisiologia-020",
+     "date": "2027-04-23",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Respiratório: mecânica respiratória e volumes/capacidades"
+    },
+    {
+     "id": "fisiologia-021",
+     "date": "2027-04-23",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Respiratório: mecânica respiratória e volumes/capacidades"
+    },
+    {
+     "id": "fisiologia-022",
+     "date": "2027-04-28",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Respiratório: difusão, troca gasosa e transporte de gases"
+    },
+    {
+     "id": "fisiologia-023",
+     "date": "2027-04-30",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Respiratório: difusão, troca gasosa e transporte de gases"
+    },
+    {
+     "id": "fisiologia-024",
+     "date": "2027-04-30",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Respiratório: controle da ventilação; prática de espirometria"
+    },
+    {
+     "id": "fisiologia-025",
+     "date": "2027-05-05",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Respiratório: controle da ventilação; prática de espirometria"
+    },
+    {
+     "id": "fisiologia-026",
+     "date": "2027-05-07",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "GD e prova do módulo Respiratório (18 pts; datas previstas)"
+    },
+    {
+     "id": "fisiologia-027",
+     "date": "2027-05-07",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "GD e prova do módulo Respiratório (18 pts; datas previstas)"
+    },
+    {
+     "id": "fisiologia-028",
+     "date": "2027-05-12",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Digestório: introdução, comportamento alimentar e ingestão"
+    },
+    {
+     "id": "fisiologia-029",
+     "date": "2027-05-14",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Digestório: introdução, comportamento alimentar e ingestão"
+    },
+    {
+     "id": "fisiologia-030",
+     "date": "2027-05-14",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Digestório: tubo digestivo e motilidade gastrointestinal"
+    },
+    {
+     "id": "fisiologia-031",
+     "date": "2027-05-19",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Digestório: tubo digestivo e motilidade gastrointestinal"
+    },
+    {
+     "id": "fisiologia-032",
+     "date": "2027-05-21",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Digestório: secreção, digestão e absorção gastrointestinal"
+    },
+    {
+     "id": "fisiologia-033",
+     "date": "2027-05-21",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Digestório: secreção, digestão e absorção gastrointestinal"
+    },
+    {
+     "id": "fisiologia-034",
+     "date": "2027-05-26",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "GD e prova do módulo Digestório (17 pts; datas previstas)"
+    },
+    {
+     "id": "fisiologia-035",
+     "date": "2027-06-02",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "GD e prova do módulo Digestório (17 pts; datas previstas)"
+    },
+    {
+     "id": "fisiologia-036",
+     "date": "2027-06-04",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Endócrino: introdução; eixo hipotálamo-hipófise e neuro-hipófise"
+    },
+    {
+     "id": "fisiologia-037",
+     "date": "2027-06-04",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Endócrino: introdução; eixo hipotálamo-hipófise e neuro-hipófise"
+    },
+    {
+     "id": "fisiologia-038",
+     "date": "2027-06-09",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Endócrino: crescimento/desenvolvimento (GH) e eixo tireoidiano"
+    },
+    {
+     "id": "fisiologia-039",
+     "date": "2027-06-11",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Endócrino: crescimento/desenvolvimento (GH) e eixo tireoidiano"
+    },
+    {
+     "id": "fisiologia-040",
+     "date": "2027-06-11",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Endócrino: eixo adrenal e pâncreas endócrino"
+    },
+    {
+     "id": "fisiologia-041",
+     "date": "2027-06-16",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Endócrino: eixo adrenal e pâncreas endócrino"
+    },
+    {
+     "id": "fisiologia-042",
+     "date": "2027-06-18",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Endócrino: calcemia/fosfatemia; reprodutor masculino"
+    },
+    {
+     "id": "fisiologia-043",
+     "date": "2027-06-18",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Endócrino: calcemia/fosfatemia; reprodutor masculino"
+    },
+    {
+     "id": "fisiologia-044",
+     "date": "2027-06-23",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "class",
+     "title": "Endócrino: reprodutor feminino"
+    },
+    {
+     "id": "fisiologia-045",
+     "date": "2027-06-25",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Endócrino: reprodutor feminino"
+    },
+    {
+     "id": "fisiologia-046",
+     "date": "2027-06-25",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "GD e prova do módulo Endócrino e Reprodutor (33 pts; datas previstas)"
+    },
+    {
+     "id": "fisiologia-047",
+     "date": "2027-06-30",
+     "startTime": "08:00",
+     "endTime": "12:00",
+     "durationMinutes": 240,
+     "type": "exam",
+     "title": "GD e prova do módulo Endócrino e Reprodutor (33 pts; datas previstas)"
+    },
+    {
+     "id": "fisiologia-048",
+     "date": "2027-07-02",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "other",
+     "title": "Segundas chamadas por módulo (mediante atestado) / exame especial / revisão",
+     "countsTowardAttendance": false
+    },
+    {
+     "id": "fisiologia-049",
+     "date": "2027-07-02",
+     "startTime": "14:00",
+     "endTime": "16:00",
+     "durationMinutes": 120,
+     "type": "other",
+     "title": "Segundas chamadas por módulo (mediante atestado) / exame especial / revisão",
+     "countsTowardAttendance": false
+    }
+   ]
+  },
+  {
+   "id": "bioquimica2",
+   "name": "Bioquímica II",
+   "totalWorkloadMinutes": 1920,
+   "requiredAttendanceRate": 0.75,
+   "activityAttendanceEnabled": false,
+   "noCallPolicy": "neutral",
+   "absencePolicy": "hours",
+   "sessions": [
+    {
+     "id": "bioquimica2-001",
+     "date": "2027-03-04",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Digestão e absorção de nutrientes"
+    },
+    {
+     "id": "bioquimica2-002",
+     "date": "2027-03-11",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Integração do metabolismo"
+    },
+    {
+     "id": "bioquimica2-003",
+     "date": "2027-03-18",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Adequação metabólica"
+    },
+    {
+     "id": "bioquimica2-004",
+     "date": "2027-03-25",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Adequação metabólica"
+    },
+    {
+     "id": "bioquimica2-005",
+     "date": "2027-04-01",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "1ª avaliação (34 pts; conteúdo até Adequação Metabólica)"
+    },
+    {
+     "id": "bioquimica2-006",
+     "date": "2027-04-08",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Desnutrição e micronutrientes"
+    },
+    {
+     "id": "bioquimica2-007",
+     "date": "2027-04-15",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Micronutrientes"
+    },
+    {
+     "id": "bioquimica2-008",
+     "date": "2027-04-22",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "2ª avaliação (32 pts; conteúdo até Micronutrientes)"
+    },
+    {
+     "id": "bioquimica2-009",
+     "date": "2027-04-29",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Síndrome Metabólica e tecido adiposo"
+    },
+    {
+     "id": "bioquimica2-010",
+     "date": "2027-05-06",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Obesidade"
+    },
+    {
+     "id": "bioquimica2-011",
+     "date": "2027-05-13",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Obesidade"
+    },
+    {
+     "id": "bioquimica2-012",
+     "date": "2027-05-20",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Diabetes"
+    },
+    {
+     "id": "bioquimica2-013",
+     "date": "2027-06-03",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "exam",
+     "title": "3ª avaliação (34 pts; prova listada após Aula 16; conteúdo a confirmar)"
+    },
+    {
+     "id": "bioquimica2-014",
+     "date": "2027-06-10",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Transporte de lipídios no sangue"
+    },
+    {
+     "id": "bioquimica2-015",
+     "date": "2027-06-17",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Dislipidemias"
+    },
+    {
+     "id": "bioquimica2-016",
+     "date": "2027-06-24",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "class",
+     "title": "Dislipidemias"
+    },
+    {
+     "id": "bioquimica2-017",
+     "date": "2027-07-01",
+     "startTime": "08:00",
+     "endTime": "10:00",
+     "durationMinutes": 120,
+     "type": "other",
+     "title": "Provas substitutivas (1ª, 2ª e 3ª avaliações)",
+     "countsTowardAttendance": false
+    }
+   ]
+  }
+ ]
+}

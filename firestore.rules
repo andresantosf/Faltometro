@@ -1,0 +1,61 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function device() { return get(/databases/$(database)/documents/allowedDevices/$(request.auth.uid)).data; }
+    function approved() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/allowedDevices/$(request.auth.uid))
+        && device().active == true;
+    }
+    function profile(p) { return p in ['u1', 'u2', 'u3', 'u4', 'u5', 'u6']; }
+    function signed(d) { return d.actorProfileId == device().profileId && d.deviceUid == request.auth.uid; }
+    // O histórico apontado por lastLogId precisa nascer na mesma gravação e descrever a mudança.
+    function logged(s, e, subject, before, after) {
+      let id = request.resource.data.lastLogId;
+      let log = getAfter(/databases/$(database)/documents/semesters/$(s)/auditLogs/$(id)).data;
+      return !exists(/databases/$(database)/documents/semesters/$(s)/auditLogs/$(id))
+        && log.eventId == e && log.subjectProfileId == subject
+        && log.before == before && log.after == after && before != after
+        && log.actorProfileId == request.resource.data.actorProfileId;
+    }
+
+    match /allowedDevices/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+    match /{path=**}/attendance/{profileId} {
+      allow read: if approved();
+    }
+    match /semesters/{s}/events/{e} {
+      allow read: if approved();
+      allow create, update: if approved() && signed(request.resource.data)
+        && request.resource.data.keys().hasOnly(['callType', 'callNote', 'actorProfileId', 'deviceUid', 'updatedAt', 'lastLogId'])
+        && request.resource.data.callType in ['oral', 'signature', 'signature_checked', 'none', 'activity', 'other']
+        && request.resource.data.callNote is string && request.resource.data.callNote.size() <= 200
+        && request.resource.data.updatedAt == request.time
+        && logged(s, e, null,
+             resource == null ? null : {'type': resource.data.callType, 'note': resource.data.callNote},
+             {'type': request.resource.data.callType, 'note': request.resource.data.callNote});
+
+      match /attendance/{p} {
+        allow create, update: if approved() && profile(p) && signed(request.resource.data)
+          && request.resource.data.keys().hasOnly(['status', 'actorProfileId', 'deviceUid', 'updatedAt', 'lastLogId'])
+          && request.resource.data.status in ['present', 'absent', 'activity', 'third', 'unrecorded']
+          && (request.resource.data.status != 'third' || p != device().profileId)
+          && request.resource.data.updatedAt == request.time
+          && logged(s, e, p, resource == null ? null : resource.data.status, request.resource.data.status);
+      }
+    }
+    match /semesters/{s}/auditLogs/{id} {
+      allow read: if approved();
+      allow create: if approved() && signed(request.resource.data)
+        && request.resource.data.keys().hasOnly(['eventId', 'subjectProfileId', 'actorProfileId', 'deviceUid', 'before', 'after', 'at'])
+        && request.resource.data.at == request.time
+        && ((request.resource.data.subjectProfileId == null
+              && getAfter(/databases/$(database)/documents/semesters/$(s)/events/$(request.resource.data.eventId)).data.lastLogId == id)
+          || (request.resource.data.subjectProfileId != null
+              && getAfter(/databases/$(database)/documents/semesters/$(s)/events/$(request.resource.data.eventId)/attendance/$(request.resource.data.subjectProfileId)).data.lastLogId == id));
+      allow update, delete: if false;
+    }
+  }
+}

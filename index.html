@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contador de Faltas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header>
+  <h1><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4m8-4v4M3 10h18M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm4 11 2 2 4-4"/></svg>Contador de Faltas</h1>
+  <button id="theme" aria-label="Alternar tema" title="Alternar tema"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+  <span id="sync" role="status">Carregando</span>
+</header>
+<p class="notice">Estimativa pessoal, não é registro oficial da UFMG.</p>
+<div id="errors" role="alert"></div>
+<main>
+  <section id="pending" hidden><h2>Aguardando autorização</h2><p>Envie este código ao administrador. A tela libera sozinha após a aprovação.</p><p><code id="uid"></code></p><button id="copy">Copiar UID</button></section>
+  <div id="dashboard" hidden>
+    <nav id="bar" aria-label="Integrantes"></nav>
+    <section id="sheet" aria-live="polite"></section>
+    <section class="agenda">
+      <div class="toolbar">
+        <button id="prev" aria-label="Mês anterior">‹</button>
+        <h2 id="month"></h2>
+        <button id="next" aria-label="Próximo mês">›</button>
+        </div>
+      <details id="filterBox"><summary id="filterTitle">Filtros</summary><div class="filters">
+        <label>Matéria <select id="fSubject"></select></label>
+        <label>Tipo <select id="fType"></select></label>
+        <label>Integrante <select id="fUser"></select></label>
+      </div></details>
+      <div id="calendar"></div>
+      <details><summary>Legenda</summary><div id="legend"></div></details>
+    </section>
+  </div>
+</main>
+<dialog id="dialog"></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
