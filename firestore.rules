@@ -2,10 +2,13 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function member() { return get(/databases/$(database)/documents/allowedUsers/$(request.auth.token.email)).data; }
-    function approved() {
+    function google() {
       return request.auth != null
         && request.auth.token.firebase.sign_in_provider == 'google.com'
-        && request.auth.token.email_verified == true
+        && request.auth.token.email_verified == true;
+    }
+    function approved() {
+      return google()
         && exists(/databases/$(database)/documents/allowedUsers/$(request.auth.token.email))
         && member().active == true;
     }
@@ -23,7 +26,25 @@ service cloud.firestore {
 
     match /allowedUsers/{email} {
       allow get: if request.auth != null && request.auth.token.email == email;
-      allow list, write: if false;
+      // Autocadastro: só o próprio e-mail, uma vez, e em um perfil ainda livre.
+      allow create: if google() && request.auth.token.email == email
+        && request.resource.data.keys().hasOnly(['profileId', 'active', 'createdAt'])
+        && profile(request.resource.data.profileId)
+        && request.resource.data.active == true
+        && request.resource.data.createdAt == request.time
+        && !exists(/databases/$(database)/documents/claims/$(request.resource.data.profileId))
+        && getAfter(/databases/$(database)/documents/claims/$(request.resource.data.profileId)).data.uid == request.auth.uid;
+      allow list, update, delete: if false;
+    }
+    match /claims/{p} {
+      allow get: if google();
+      allow create: if google() && profile(p)
+        && request.resource.data.keys().hasOnly(['uid', 'createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.createdAt == request.time
+        && !exists(/databases/$(database)/documents/allowedUsers/$(request.auth.token.email))
+        && getAfter(/databases/$(database)/documents/allowedUsers/$(request.auth.token.email)).data.profileId == p;
+      allow list, update, delete: if false;
     }
     match /{path=**}/attendance/{profileId} {
       allow read: if approved();

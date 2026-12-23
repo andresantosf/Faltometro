@@ -103,3 +103,5 @@ details[open]>summary::after{transform:rotate(-135deg)}
 summary small{order:1;flex-basis:100%;font-weight:400;color:var(--muted)}
 #sheet details,.agenda>details{border-bottom:1px solid var(--line)}
 .day{min-height:5rem}@media(max-width:600px){.day{min-height:3.5rem}}
+#profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:var(--s4) 0}
+#newEmail{overflow-wrap:anywhere}

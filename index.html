@@ -19,7 +19,8 @@
 <div id="errors" role="alert"></div>
 <main>
   <section id="login" class="gate" hidden><h2>Entrar</h2><p>Use a conta Google que foi liberada para o grupo.</p><button id="google">Entrar com Google</button></section>
-  <section id="pending" class="gate" hidden><h2>Conta sem acesso</h2><p>Peça ao administrador para liberar este e-mail. A tela abre sozinha depois.</p><p><code id="email"></code></p></section>
+  <section id="register" class="gate" hidden><h2>Quem é você?</h2><p>Escolha o seu perfil para vincular a <b id="newEmail"></b>. Depois só o administrador consegue trocar.</p><div id="profiles"></div><button id="claim" disabled>Escolha um perfil</button></section>
+  <section id="pending" class="gate" hidden><h2>Conta sem acesso</h2><p>Este e-mail está desativado. Fale com o administrador.</p><p><code id="email"></code></p></section>
   <div id="dashboard" hidden>
     <nav id="bar" aria-label="Integrantes"></nav>
     <section id="sheet" aria-live="polite"></section>

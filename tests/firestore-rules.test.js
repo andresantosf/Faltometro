@@ -52,3 +52,14 @@ test('só conta Google vale', async () => {
   await assertSucceeds(getDoc(doc(as('ok'), P)));
   await assertFails(getDoc(doc(as('ok', 'password'), P)));
 });
+test('cada conta vincula um perfil livre, uma única vez', async () => {
+  const claim = (uid, p) => {
+    const db = as(uid), b = writeBatch(db);
+    b.set(doc(db, 'claims', p), { uid, createdAt: now() });
+    b.set(doc(db, 'allowedUsers', `${uid}@gmail.com`), { profileId: p, active: true, createdAt: now() });
+    return b.commit();
+  };
+  await assertSucceeds(claim('novo', 'u3'));
+  await assertFails(claim('outro', 'u3'));
+  await assertFails(claim('novo', 'u4'));
+});

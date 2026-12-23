@@ -99,13 +99,44 @@ async function start() {
     stop?.(); stop = null;
     api.logOut().catch(fail);
   };
-  watchUser(({ email, profileId }) => {
+  async function chooseProfile() {
+    const box = $('profiles'), ok = $('claim');
+    let pick = null;
+    ok.disabled = true; ok.textContent = 'Escolha um perfil';
+    box.textContent = 'Carregando perfis';
+    try {
+      const taken = await api.takenProfiles(users.map((u) => u.id));
+      box.innerHTML = users.map(card).join('');
+      for (const b of box.children) {
+        const u = users.find((x) => x.id === b.dataset.user);
+        b.disabled = taken.has(u.id);
+        b.querySelector('small').textContent = b.disabled ? 'Já em uso' : 'Livre';
+        b.onclick = () => {
+          pick = u.id;
+          for (const x of box.children) x.setAttribute('aria-pressed', x === b);
+          ok.disabled = false; ok.textContent = `Vincular como ${u.name}`;
+        };
+      }
+    } catch (e) { box.textContent = ''; $('errors').textContent = `Não foi possível carregar os perfis (${e.code ?? e.message}).`; }
+    ok.onclick = () => {
+      ok.disabled = true; ok.textContent = 'Vinculando';
+      api.claimProfile(pick).catch(async (e) => {
+        await chooseProfile();
+        $('errors').textContent = `Não foi possível vincular (${e.code ?? e.message}).`;
+      });
+    };
+  }
+  watchUser(({ email, profileId, registered }) => {
     const known = users.some((u) => u.id === profileId);
     closePanel(); $('dialog').close();
     stop?.(); stop = null; records = {}; logs = null;
     me = viewing = known ? profileId : null;
     $('login').hidden = !!email;
-    $('pending').hidden = !email || known;
+    $('pending').hidden = !email || known || !registered;
+    $('register').hidden = !email || registered;
+    $('newEmail').textContent = email ?? '';
+    $('errors').textContent = '';
+    if (email && !registered) chooseProfile();
     $('logout').hidden = !email;
     $('email').textContent = email ?? '';
     render();

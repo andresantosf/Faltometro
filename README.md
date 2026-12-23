@@ -36,6 +36,9 @@ Edite `name`, `color` e `order`. Coloque a foto em `assets/avatars/` e ajuste `p
 4. Firestore > Regras: cole todo o `firestore.rules` e publique.
 
 ### Liberar um integrante
+No primeiro login, a pessoa escolhe um perfil livre e o site cria `allowedUsers/{email}` e `claims/{profileId}`. Para liberar um perfil, apague os dois documentos.
+
+Cadastro manual (opcional): crie também `claims/{profileId}`, para o perfil não ser escolhido por outra pessoa.
 No Firestore, crie a coleção `allowedUsers`, com um documento cujo ID é o e-mail Google (em minúsculas) e os campos `profileId` (string, `u1` a `u6`) e `active` (boolean, `true`).
 Para bloquear, mude `active` para `false`. Não coloque e-mails nos arquivos do repositório.
 

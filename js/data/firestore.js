@@ -16,8 +16,24 @@ export function watchUser(onChange, onError) {
     if (user.isAnonymous) return U.signOut(auth).catch(onError);
     stopMember = F.onSnapshot(F.doc(db, 'allowedUsers', user.email), (snap) => {
       const d = snap.data();
-      onChange({ email: user.email, profileId: d?.active === true ? d.profileId : null });
+      onChange({ email: user.email, profileId: d?.active === true ? d.profileId : null, registered: snap.exists() });
     }, onError);
+  });
+}
+
+// Perfis que já têm um e-mail vinculado.
+export async function takenProfiles(ids) {
+  const snaps = await Promise.all(ids.map((id) => F.getDoc(F.doc(db, 'claims', id))));
+  return new Set(ids.filter((_, i) => snaps[i].exists()));
+}
+// Vincula o e-mail ao perfil. Transação: a tela só muda após a confirmação do servidor.
+export async function claimProfile(profileId) {
+  const { email, uid } = auth.currentUser;
+  const claim = F.doc(db, 'claims', profileId);
+  await F.runTransaction(db, async (tx) => {
+    if ((await tx.get(claim)).exists()) throw new Error('perfil já em uso');
+    tx.set(claim, { uid, createdAt: F.serverTimestamp() });
+    tx.set(F.doc(db, 'allowedUsers', email), { profileId, active: true, createdAt: F.serverTimestamp() });
   });
 }
 
