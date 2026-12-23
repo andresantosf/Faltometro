@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "André",
+      "photo": "assets/avatars/u1.svg",
+      "color": "#a23b5a",
+      "order": 1
+    },
+    {
+      "id": "u2",
+      "name": "Rocha",
+      "photo": "assets/avatars/u2.svg",
+      "color": "#1f6f78",
+      "order": 2
+    },
+    {
+      "id": "u3",
+      "name": "Frizo",
+      "photo": "assets/avatars/u3.svg",
+      "color": "#6a4c9c",
+      "order": 3
+    },
+    {
+      "id": "u4",
+      "name": "Wallenberg",
+      "photo": "assets/avatars/u4.svg",
+      "color": "#9a6b00",
+      "order": 4
+    },
+    {
+      "id": "u5",
+      "name": "Pinotti",
+      "photo": "assets/avatars/u5.svg",
+      "color": "#2f6b3c",
+      "order": 5
+    },
+    {
+      "id": "u6",
+      "name": "Lucca",
+      "photo": "assets/avatars/u6.svg",
+      "color": "#2d5a9e",
+      "order": 6
+    }
+  ]
+}
